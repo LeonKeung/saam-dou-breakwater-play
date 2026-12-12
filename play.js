@@ -149,7 +149,7 @@ $("btn-play").addEventListener("click", async () => {
     const config = {
       executable: "game",
       canvas: $("canvas"),
-      canvasResizePolicy: 0,
+      canvasResizePolicy: 2,
       focusCanvas: true,
       fileSizes: sizes,
       persistentPaths: ["/userfs"],

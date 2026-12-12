@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#070f17">
+  <title>風暴中繼站 · 體感可玩</title>
+  <link rel="icon" href="breakwater.png">
+  <link rel="stylesheet" href="play.css">
+</head>
+<body>
+  <div id="boot">
+    <header>
+      <div class="eyebrow">RELAY STATION 07 · 體感修改版</div>
+      <h1>風暴中繼站</h1>
+      <p>鏡頭判斷跑／跳／手打／腳踢。強度跟殭屍版本（90 秒動 + 30 秒休）。無限 shield，唔會因為血歸零結束。</p>
+    </header>
+    <section class="pick">
+      <p class="lab">時長</p>
+      <div class="row" id="dur-row">
+        <button type="button" class="tile sel" data-dur="20">20 分鐘</button>
+        <button type="button" class="tile" data-dur="30">30 分鐘</button>
+        <button type="button" class="tile" data-dur="40">40 分鐘</button>
+      </div>
+      <p class="hint">20＝外甲板→貨架→停電節點 · 30＝再加主雷達 · 40＝再加 carrier</p>
+      <p class="lab">鏡頭</p>
+      <p id="cam-status" class="status">尚未開相機</p>
+      <video id="cam" playsinline muted autoplay></video>
+      <canvas id="skel" width="320" height="240"></canvas>
+      <div class="row">
+        <button type="button" id="btn-cam" class="primary">開相機</button>
+        <button type="button" id="btn-play" class="primary" disabled>開始遊戲</button>
+      </div>
+      <p class="hint">冇鏡頭都可以用鍵盤：WASD 郁、空白跳、滑鼠左鍵打。體感預設優先。</p>
+      <p id="err" class="err" hidden></p>
+    </section>
+  </div>
+
+  <div id="game-wrap" hidden>
+    <canvas id="canvas" tabindex="0"></canvas>
+    <div id="hud-motion">
+      <video id="cam-mini" playsinline muted autoplay></video>
+      <div id="move-label">—</div>
+      <div id="cam-pill">鏡頭：—</div>
+    </div>
+    <div id="loading">
+      <p id="status">載入中…</p>
+      <meter id="meter" min="0" max="100" value="0"></meter>
+      <output id="percent">0%</output>
+    </div>
+  </div>
+
+  <script type="module" src="play.js"></script>
+</body>
+</html>

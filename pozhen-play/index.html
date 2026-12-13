@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>三國·破陣 · 體感</title>
+    <link rel="icon" type="image/png" href="./assets/favicon-af-ZMSAE.png" />
+    <style>
+      html,body{margin:0;padding:0;width:100%;height:100%;background:#10141e}
+      #boot-splash{position:fixed;top:0;left:0;right:0;bottom:0;z-index:9999;width:100%;height:100%;background:#15110d;background:radial-gradient(circle at 50% 42%,#3a2614 0%,#1a1410 56%,#0d0c10 100%);color:#f6ebd4;font-family:system-ui,-apple-system,'Segoe UI',Roboto,'PingFang SC','Microsoft YaHei',serif,sans-serif;transition:opacity .42s ease,visibility .42s ease;user-select:none;overflow:hidden}
+      #boot-splash.fade-out{opacity:0;visibility:hidden;pointer-events:none}
+      .boot-wrap{display:table;width:100%;height:100%;table-layout:fixed}
+      .boot-cell{display:table-cell;vertical-align:middle;text-align:center;padding:16px 14px}
+      .boot-orbit{position:relative;width:80px;height:80px;margin:0 auto 18px auto}
+      .boot-ring{position:absolute;top:0;left:0;right:0;bottom:0;border-radius:50%;border:2px solid #5c4420;border-color:rgba(232,195,115,.26);border-top-color:#e8c373;border-right-color:#d97706;animation:bootSpin 1.4s linear infinite}
+      .boot-ring.inner{top:10px;left:10px;right:10px;bottom:10px;border-width:2px;border-color:#6b261c;border-color:rgba(196,60,42,.28);border-bottom-color:#c83e2b;border-left-color:#f2c97d;animation:bootSpinRev 2s linear infinite}
+      .boot-seal{position:absolute;top:50%;left:50%;width:34px;height:34px;line-height:34px;margin:-17px 0 0 -17px;border-radius:6px;background:#9e281b;background:linear-gradient(145deg,#c93b29 0%,#861e14 100%);border:1px solid #e8c373;color:#fff5dc;font-size:18px;font-weight:800;text-align:center;box-shadow:0 0 18px rgba(217,119,6,.55);animation:bootPulse 1.6s ease-in-out infinite}
+      .boot-title{font-size:24px;line-height:1.28;font-weight:800;letter-spacing:.18em;color:#e8c373;text-align:center;padding:0 8px;word-wrap:break-word}
+      @supports (-webkit-background-clip:text) or (background-clip:text){
+        .boot-title{font-size:clamp(20px,4.2vw,34px);background:linear-gradient(90deg,#fff3d1 0%,#e8c373 50%,#d97706 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+      }
+      .boot-en{margin-top:4px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#b89e72}
+      .boot-sub{margin-top:14px;font-size:13px;letter-spacing:.08em;color:#e2d5bc}
+      .boot-bar{margin:14px auto 0 auto;width:220px;max-width:74%;height:4px;border-radius:999px;background:#2a2219;background:rgba(255,236,196,.12);overflow:hidden}
+      .boot-bar-fill{width:30%;height:100%;border-radius:inherit;background:#d97706;background:linear-gradient(90deg,#c83e2b,#e8c373,#f59e0b);transition:width .25s ease}
+      .boot-preview-tip{margin:14px auto 0 auto;max-width:300px;font-size:11px;line-height:1.55;color:#9e8d72}
+      @keyframes bootSpin{to{transform:rotate(360deg)}}
+      @keyframes bootSpinRev{to{transform:rotate(-360deg)}}
+      @keyframes bootPulse{0%,100%{transform:scale(.95);opacity:.9}50%{transform:scale(1.08);opacity:1}}
+    </style>
+    <script type="module" crossorigin src="./assets/index-CZMUIYRE.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/vendor-vue-D0D9FJ10.js">
+    <link rel="modulepreload" crossorigin href="./assets/vendor-three-DSFWhgE2.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-BlqZVWL2.css">
+  </head>
+  <body>
+    <div id="boot-splash" role="status" aria-live="polite">
+      <div class="boot-wrap">
+        <div class="boot-cell">
+          <div class="boot-orbit" aria-hidden="true">
+            <div class="boot-ring"></div>
+            <div class="boot-ring inner"></div>
+            <div class="boot-seal">破</div>
+          </div>
+          <div class="boot-title">三国 · 破阵</div>
+          <div class="boot-en">THREE KINGDOMS · POZHEN</div>
+          <div class="boot-sub" id="boot-splash-status">正在点燃点将台烽火…</div>
+          <div class="boot-bar"><div class="boot-bar-fill" id="boot-splash-fill"></div></div>
+          <div class="boot-preview-tip">3D 三国无双动作 · 双击用浏览器打开即可离线游玩</div>
+        </div>
+      </div>
+    </div>
+    <div id="app"></div>
+  </body>
+</html>

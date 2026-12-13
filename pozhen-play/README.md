@@ -1,3 +1,5 @@
-# 三國·破陣 · 體感可玩
+# 三國·破陣 · 體感可玩版（pozhen-play）
 
-開局捕捉（約10秒）後開始。鏡頭預覽疊真實姿態四肢線條。核對可用 ?fakecam=1。
+線上：https://leonkeung.github.io/saam-dou-breakwater-play/pozhen-play/
+
+由 /workspace/exergame/play-pozhen 建置輸出。

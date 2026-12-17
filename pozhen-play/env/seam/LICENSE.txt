@@ -1,0 +1,4 @@
+Poly Haven textures (CC0 1.0) — in-game materials
+- brown_mud_02 — https://polyhaven.com/a/brown_mud_02
+- forest_ground_04 — https://polyhaven.com/a/forest_ground_04
+Downloaded 1k jpg Diffuse / nor_gl / Rough.
